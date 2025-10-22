@@ -54,8 +54,8 @@ def bubble(array, reverse=False):
     for i in range(n):
         swap=0
         for j in range(0,n-i-1):
-            if array[j]>array[j+1]:
-                array[j],array[j+1]=array[j+1],array[j]
+            if array[j]>array[j + 1]:
+                array[j],array[j + 1]=array[j+1],array[j]
                 swap=1
         if swap==0:
             break
